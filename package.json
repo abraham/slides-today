@@ -94,7 +94,7 @@
     "prettier": "3.10.1",
     "prettier-plugin-package": "2.0.0",
     "puppeteer": "^25.18.1",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "start-server-and-test": "3.0.13",
     "stylelint": "18.2.0",
     "stylelint-config-sass-guidelines": "14.0.0",
