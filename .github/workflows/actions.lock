@@ -15,7 +15,7 @@ workflows:
         - 'abraham/firebase-wif@v0.3.1'
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
-        - 'w9jds/firebase-action@v15.38.1'
+        - 'w9jds/firebase-action@v15.39.0'
     '.github/workflows/lint.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
@@ -61,8 +61,8 @@ dependencies:
         commit: 'sha1-f7e634c1119b73c70851271c2182a2be93d762a1'
         owner_id: 30832600
         repo_id: 210552904
-    'w9jds/firebase-action@v15.38.1':
-        ref: 'v15.38.1'
-        commit: 'sha1-5d30251879026556aabf6fdf67a0d3fa5eebb440'
+    'w9jds/firebase-action@v15.39.0':
+        ref: 'v15.39.0'
+        commit: 'sha1-13470c253db8ececabfa3f5529a04ca3a8886373'
         owner_id: 164540
         repo_id: 159878508
