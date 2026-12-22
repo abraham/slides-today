@@ -86,7 +86,7 @@
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "firebase-admin": "^14.6.0",
-    "firebase-tools": "^15.39.0",
+    "firebase-tools": "^16.0.1",
     "jsdom": "^31.0.1",
     "jsonc-parser": "^3.2.1",
     "lockfile-lint": "5.1.0",
