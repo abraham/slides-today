@@ -76,7 +76,7 @@
     "@lhci/cli": "0.17.0",
     "@testing-library/dom": "^10.4.1",
     "@types/chai": "5.2.3",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.12",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
     "angular-eslint": "22.8.0",
