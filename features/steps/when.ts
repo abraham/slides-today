@@ -2,7 +2,7 @@ import { expect } from 'chai';
 import { When } from '@cucumber/cucumber';
 import { wait } from 'pptr-testing-library';
 import { ElementHandle, Page } from 'puppeteer';
-import { isInteractiveElement, sleep } from '../support/utils.js';
+import { closestInteractiveElement, sleep } from '../support/utils.js';
 
 When('I visit {url}', async function (url: string): Promise<void> {
   this.response = await this.page.goto(url, {
@@ -15,11 +15,11 @@ async function clickWhenSettled(
   getElement: () => Promise<ElementHandle<Element>>,
 ): Promise<void> {
   await wait(async () => {
-    const element = await getElement();
-    expect(
-      await isInteractiveElement(page, element),
-      'Element (or close ancestor) must be interactive',
-    ).to.eq(true);
+    // Click the control itself, as its text can be covered by the control's own touch target.
+    const element = await closestInteractiveElement(page, await getElement());
+    if (!element) {
+      throw new Error('Element (or close ancestor) must be interactive');
+    }
     // Clicks on an element that is still animating, such as a menu item, land in the wrong place.
     const box = await element.boundingBox();
     await sleep(0.1);

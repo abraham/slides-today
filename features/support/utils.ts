@@ -22,20 +22,17 @@ const interactiveTag = async (
   return tagNames.some(tagName => validTag(tagName));
 };
 
-export const isInteractiveElement = async (
+export const closestInteractiveElement = async (
   page: Page,
-  element: ElementHandle<Node> | null,
-): Promise<boolean> => {
-  let i = 0;
-  while (element && i < 4) {
-    if (await interactiveTag(page, element)) {
-      return true;
-    } else {
-      i++;
-      element = await element
-        .getProperty('parentElement')
-        .then(e => e?.asElement() || null);
+  element: ElementHandle<Element>,
+): Promise<ElementHandle<Element> | null> => {
+  let current: ElementHandle<Element> | null = element;
+  for (let i = 0; current && i < 4; i++) {
+    if (await interactiveTag(page, current)) {
+      return current;
     }
+    const parent = await current.getProperty('parentElement');
+    current = parent.asElement() as ElementHandle<Element> | null;
   }
-  return false;
+  return null;
 };
