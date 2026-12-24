@@ -82,7 +82,7 @@
     "angular-eslint": "22.8.0",
     "bundlesize2": "^0.0.35",
     "chai": "6.3.0",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "firebase-admin": "^14.6.0",
