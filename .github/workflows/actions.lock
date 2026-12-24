@@ -10,7 +10,7 @@ workflows:
         - 'abraham/firebase-wif@v0.3.1'
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
-        - 'firebaseextended/action-hosting-deploy@v0.11.0'
+        - 'firebaseextended/action-hosting-deploy@v0.12.0'
     '.github/workflows/deploy.yaml':
         - 'abraham/firebase-wif@v0.3.1'
         - 'actions/checkout@v7.0.1'
@@ -51,9 +51,9 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'firebaseextended/action-hosting-deploy@v0.11.0':
-        ref: 'v0.11.0'
-        commit: 'sha1-500ac625ca2dd40cbd15f7659af953801858032a'
+    'firebaseextended/action-hosting-deploy@v0.12.0':
+        ref: 'v0.12.0'
+        commit: 'sha1-29553fc0f0df023a63adbadd02d89f8e4011932a'
         owner_id: 42357678
         repo_id: 290288569
     'treosh/lighthouse-ci-action@13.9.0':
